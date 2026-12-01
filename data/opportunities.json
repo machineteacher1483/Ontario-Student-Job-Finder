@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-09T22:50:40",
+  "generated_at": "2026-12-01T03:29:55",
   "refresh_interval_days": 20,
   "counts": {
-    "total": 107,
-    "active": 10,
-    "archived": 97,
+    "total": 110,
+    "active": 6,
+    "archived": 104,
     "pending_review": 0
   },
   "source_health": {
     "Adzuna": {
-      "last_attempt": "2026-11-09T22:50:39",
-      "last_matched_count": 10,
+      "last_attempt": "2026-12-01T03:29:53",
+      "last_matched_count": 6,
       "last_outcome": "ok",
-      "last_raw_count": 19,
-      "last_success": "2026-11-09T22:50:39",
+      "last_raw_count": 11,
+      "last_success": "2026-12-01T03:29:53",
       "needs_review": false
     },
     "Curated (hand-entered)": {
@@ -32,23 +32,181 @@
       "needs_review": false
     },
     "Faire": {
-      "last_attempt": "2026-11-09T22:50:38",
+      "last_attempt": "2026-12-01T03:29:52",
       "last_matched_count": 0,
       "last_outcome": "ok",
-      "last_raw_count": 67,
-      "last_success": "2026-11-09T22:50:38",
+      "last_raw_count": 73,
+      "last_success": "2026-12-01T03:29:52",
       "needs_review": false
     },
     "Wealthsimple": {
-      "last_attempt": "2026-11-09T22:50:38",
+      "last_attempt": "2026-12-01T03:29:52",
       "last_matched_count": 0,
       "last_outcome": "ok",
-      "last_raw_count": 42,
-      "last_success": "2026-11-09T22:50:38",
+      "last_raw_count": 35,
+      "last_success": "2026-12-01T03:29:52",
       "needs_review": false
     }
   },
   "opportunities": [
+    {
+      "title": "Social Media Student Intern (Co-op)",
+      "employer": "AV Social Media",
+      "source_url": "https://www.adzuna.ca/details/5981131374?utm_medium=api&utm_source=b43d3547",
+      "source_type": "adzuna",
+      "source_name": "Adzuna",
+      "city": "Toronto",
+      "province": "ON",
+      "term": "",
+      "opportunity_type": "co-op",
+      "program_tags": [
+        "CS/IT/Data",
+        "Psychology/Social Work/Health Sciences",
+        "Media/Design"
+      ],
+      "industry": "IT Jobs",
+      "deadline": null,
+      "posted_at": "2026-11-27",
+      "date_collected": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "status": "active",
+      "flags": [
+        "verdict:publish",
+        "confidence:97"
+      ],
+      "id": "4aa31103c6f94b5c"
+    },
+    {
+      "title": "Commercial Banking Rotational Internship (Office of Chief Data & Analytics, Business Enablement and Strategic Initiatives), Summer 2027 - 4 Months",
+      "employer": "BMO",
+      "source_url": "https://www.adzuna.ca/details/5982204736?utm_medium=api&utm_source=b43d3547",
+      "source_type": "adzuna",
+      "source_name": "Adzuna",
+      "city": "Toronto",
+      "province": "ON",
+      "term": "Summer 2027",
+      "opportunity_type": "co-op",
+      "program_tags": [
+        "CS/IT/Data",
+        "Logistics/Business",
+        "Media/Design"
+      ],
+      "industry": "Customer Services Jobs",
+      "deadline": null,
+      "posted_at": "2026-11-28",
+      "date_collected": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "status": "active",
+      "flags": [
+        "verdict:publish",
+        "confidence:97"
+      ],
+      "id": "fbb16a92c6eb97b7"
+    },
+    {
+      "title": "Future Opportunities | Join the Cansel Group Talent Network",
+      "employer": "Cansel Survey Equipment Inc.",
+      "source_url": "https://www.adzuna.ca/details/5974251160?utm_medium=api&utm_source=b43d3547",
+      "source_type": "adzuna",
+      "source_name": "Adzuna",
+      "city": "Richmond Hill",
+      "province": "ON",
+      "term": "",
+      "opportunity_type": "co-op",
+      "program_tags": [
+        "CS/IT/Data",
+        "Media/Design"
+      ],
+      "industry": "Accounting & Finance Jobs",
+      "deadline": null,
+      "posted_at": "2026-11-21",
+      "date_collected": "2026-11-09",
+      "last_verified": "2026-12-01",
+      "status": "active",
+      "flags": [
+        "verdict:publish",
+        "confidence:97"
+      ],
+      "id": "c7bf7169fe6e56c4"
+    },
+    {
+      "title": "Future Opportunities | Join the Cansel Group Talent Network",
+      "employer": "Cansel Survey Equipment Inc.",
+      "source_url": "https://www.adzuna.ca/details/5949195343?utm_medium=api&utm_source=b43d3547",
+      "source_type": "adzuna",
+      "source_name": "Adzuna",
+      "city": "Ottawa",
+      "province": "ON",
+      "term": "",
+      "opportunity_type": "co-op",
+      "program_tags": [
+        "CS/IT/Data",
+        "Media/Design"
+      ],
+      "industry": "Accounting & Finance Jobs",
+      "deadline": null,
+      "posted_at": "2026-11-01",
+      "date_collected": "2026-11-09",
+      "last_verified": "2026-12-01",
+      "status": "active",
+      "flags": [
+        "verdict:publish",
+        "confidence:97"
+      ],
+      "id": "339a44b1ad17dd5e"
+    },
+    {
+      "title": "Treasury & Payment Solutions Strategy Internship, Summer 2027 (4 months)",
+      "employer": "Bank of Montreal",
+      "source_url": "https://www.adzuna.ca/details/5962873931?utm_medium=api&utm_source=b43d3547",
+      "source_type": "adzuna",
+      "source_name": "Adzuna",
+      "city": "Toronto",
+      "province": "ON",
+      "term": "Summer 2027",
+      "opportunity_type": "co-op",
+      "program_tags": [
+        "CS/IT/Data",
+        "Media/Design"
+      ],
+      "industry": "Accounting & Finance Jobs",
+      "deadline": null,
+      "posted_at": "2026-11-12",
+      "date_collected": "2026-12-01",
+      "last_verified": "2026-12-01",
+      "status": "active",
+      "flags": [
+        "verdict:publish",
+        "confidence:97"
+      ],
+      "id": "4d1f2569d544c39e"
+    },
+    {
+      "title": "Engineering Student",
+      "employer": "GHD",
+      "source_url": "https://www.adzuna.ca/details/5955455387?utm_medium=api&utm_source=b43d3547",
+      "source_type": "adzuna",
+      "source_name": "Adzuna",
+      "city": "Toronto Dominion Centre",
+      "province": "ON",
+      "term": "Winter 2027",
+      "opportunity_type": "co-op",
+      "program_tags": [
+        "CS/IT/Data",
+        "Logistics/Business"
+      ],
+      "industry": "Engineering Jobs",
+      "deadline": null,
+      "posted_at": "2026-11-06",
+      "date_collected": "2026-11-09",
+      "last_verified": "2026-12-01",
+      "status": "active",
+      "flags": [
+        "verdict:publish",
+        "confidence:97"
+      ],
+      "id": "e654aa36b308e208"
+    },
     {
       "title": "Electrical Engineering Intern/Co-op",
       "employer": "GFT",
@@ -69,10 +227,11 @@
       "posted_at": "2026-11-08",
       "date_collected": "2026-11-09",
       "last_verified": "2026-11-09",
-      "status": "active",
+      "status": "archived",
       "flags": [
         "verdict:publish",
-        "confidence:97"
+        "confidence:97",
+        "disappeared_from_source"
       ],
       "id": "e75a13852ab5f445"
     },
@@ -97,10 +256,11 @@
       "posted_at": "2026-11-07",
       "date_collected": "2026-11-09",
       "last_verified": "2026-11-09",
-      "status": "active",
+      "status": "archived",
       "flags": [
         "verdict:publish",
-        "confidence:97"
+        "confidence:97",
+        "disappeared_from_source"
       ],
       "id": "4d64c165a096ca6c"
     },
@@ -123,10 +283,11 @@
       "posted_at": "2026-11-06",
       "date_collected": "2026-11-09",
       "last_verified": "2026-11-09",
-      "status": "active",
+      "status": "archived",
       "flags": [
         "verdict:publish",
-        "confidence:97"
+        "confidence:97",
+        "disappeared_from_source"
       ],
       "id": "2164945ff5d4c840"
     },
@@ -148,10 +309,11 @@
       "posted_at": "2026-10-22",
       "date_collected": "2026-11-09",
       "last_verified": "2026-11-09",
-      "status": "active",
+      "status": "archived",
       "flags": [
         "verdict:publish",
-        "confidence:97"
+        "confidence:97",
+        "disappeared_from_source"
       ],
       "id": "d3d255466e97f972"
     },
@@ -173,64 +335,13 @@
       "posted_at": "2026-10-22",
       "date_collected": "2026-11-09",
       "last_verified": "2026-11-09",
-      "status": "active",
+      "status": "archived",
       "flags": [
         "verdict:publish",
-        "confidence:97"
+        "confidence:97",
+        "disappeared_from_source"
       ],
       "id": "1a67194e3cc1e50d"
-    },
-    {
-      "title": "Future Opportunities | Join the Cansel Group Talent Network",
-      "employer": "Cansel Survey Equipment Inc.",
-      "source_url": "https://www.adzuna.ca/details/5937866736?utm_medium=api&utm_source=b43d3547",
-      "source_type": "adzuna",
-      "source_name": "Adzuna",
-      "city": "Richmond Hill",
-      "province": "ON",
-      "term": "",
-      "opportunity_type": "co-op",
-      "program_tags": [
-        "CS/IT/Data",
-        "Media/Design"
-      ],
-      "industry": "Customer Services Jobs",
-      "deadline": null,
-      "posted_at": "2026-10-22",
-      "date_collected": "2026-11-09",
-      "last_verified": "2026-11-09",
-      "status": "active",
-      "flags": [
-        "verdict:publish",
-        "confidence:97"
-      ],
-      "id": "c7bf7169fe6e56c4"
-    },
-    {
-      "title": "Future Opportunities | Join the Cansel Group Talent Network",
-      "employer": "Cansel Survey Equipment Inc.",
-      "source_url": "https://www.adzuna.ca/details/5949195343?utm_medium=api&utm_source=b43d3547",
-      "source_type": "adzuna",
-      "source_name": "Adzuna",
-      "city": "Ottawa",
-      "province": "ON",
-      "term": "",
-      "opportunity_type": "co-op",
-      "program_tags": [
-        "CS/IT/Data",
-        "Media/Design"
-      ],
-      "industry": "Customer Services Jobs",
-      "deadline": null,
-      "posted_at": "2026-11-01",
-      "date_collected": "2026-11-09",
-      "last_verified": "2026-11-09",
-      "status": "active",
-      "flags": [
-        "verdict:publish",
-        "confidence:97"
-      ],
-      "id": "339a44b1ad17dd5e"
     },
     {
       "title": "Co-op and Internship Officer - Limited Term",
@@ -248,10 +359,11 @@
       "posted_at": "2026-10-14",
       "date_collected": "2026-10-19",
       "last_verified": "2026-11-09",
-      "status": "active",
+      "status": "archived",
       "flags": [
         "verdict:publish",
-        "confidence:97"
+        "confidence:97",
+        "disappeared_from_source"
       ],
       "id": "0678b08b42ce06a3"
     },
@@ -274,38 +386,13 @@
       "posted_at": "2026-10-29",
       "date_collected": "2026-11-09",
       "last_verified": "2026-11-09",
-      "status": "active",
+      "status": "archived",
       "flags": [
         "verdict:publish",
-        "confidence:97"
+        "confidence:97",
+        "disappeared_from_source"
       ],
       "id": "33e8d52ac241f2b0"
-    },
-    {
-      "title": "Engineering Student",
-      "employer": "GHD",
-      "source_url": "https://www.adzuna.ca/details/5955455387?utm_medium=api&utm_source=b43d3547",
-      "source_type": "adzuna",
-      "source_name": "Adzuna",
-      "city": "Toronto Dominion Centre",
-      "province": "ON",
-      "term": "Winter 2027",
-      "opportunity_type": "co-op",
-      "program_tags": [
-        "CS/IT/Data",
-        "Logistics/Business"
-      ],
-      "industry": "Engineering Jobs",
-      "deadline": null,
-      "posted_at": "2026-11-06",
-      "date_collected": "2026-11-09",
-      "last_verified": "2026-11-09",
-      "status": "active",
-      "flags": [
-        "verdict:publish",
-        "confidence:97"
-      ],
-      "id": "e654aa36b308e208"
     },
     {
       "title": "Intern, Client Experience Strategy & Operations",
